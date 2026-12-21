@@ -22,7 +22,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:22px}
 body{margin:0;background:var(--paper);color:var(--ink);font:600 16px/1.85 "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;-webkit-text-size-adjust:100%;font-feature-settings:"palt";line-break:strict;overflow-wrap:anywhere}
 h1,h2,h3,p,figure,ol,ul,dl,dd{margin:0}
-h1,h2,h3,strong,summary,button,.brand{font-weight:900}
+h1,h2,h3,strong,summary,button,.brand{font-weight:800}
 a,button{color:inherit;text-underline-offset:4px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button{font-family:inherit;cursor:pointer;font-size:inherit;letter-spacing:.02em}
 a:hover{text-decoration-thickness:2px}
@@ -36,7 +36,7 @@ img{display:block;width:100%;height:auto}
 .top{position:relative;overflow:hidden;background:radial-gradient(circle,#d7b27340 1.1px,transparent 1.4px) 0 0/21px 21px,var(--paper)}
 header,.brand,nav,.pill,.eyebrow,.playBtn,.player,.creditRow{display:flex;align-items:center}
 header{justify-content:space-between;padding:27px 0 22px;gap:15px}
-.brand{gap:11px;font-size:23px;letter-spacing:-.025em;line-height:1.2;text-decoration:none;white-space:nowrap}
+.brand{gap:11px;font-size:23px;letter-spacing:0;line-height:1.2;text-decoration:none;white-space:nowrap}
 .brand span{width:45px;height:39px;background:var(--sun);display:grid;place-items:center;border:2.5px solid var(--ink);border-radius:11px;box-shadow:0 3px var(--ink);transform:rotate(-8deg)}
 .icon{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 nav{gap:30px;font-size:15px}
@@ -48,9 +48,9 @@ nav a:not(.pill):hover{text-decoration:underline}
 .hero{position:relative;display:grid;grid-template-columns:53% 43%;align-items:center;justify-content:space-between;padding:clamp(44px,5vw,72px) 0 clamp(70px,7vw,108px)}
 .eyebrow{font-size:15px;letter-spacing:.09em;gap:10px;margin:0 0 20px}
 .eyebrow:before{content:"";display:block;height:11px;width:11px;border:2px solid var(--ink);background:var(--mint);border-radius:50%}
-h1{font-size:clamp(54px,6.5vw,87px);line-height:1.21;letter-spacing:-.065em;margin-left:-.045em;-webkit-text-stroke:.018em}
+h1{font-size:clamp(47px,6.1vw,83px);line-height:1.21;letter-spacing:.008em;margin-left:-.03em;font-feature-settings:"palt" 0;font-weight:800}
 h1 span{position:relative;display:inline-block;isolation:isolate}
-h1 span:after{content:"";position:absolute;left:-.03em;bottom:.02em;width:98%;height:.27em;z-index:-1;background:var(--sun);border-radius:51% 30% 45% 16%;transform:rotate(-2deg)}
+h1 span:after{content:"";position:absolute;left:-.03em;bottom:.02em;width:85%;height:.25em;z-index:-1;background:var(--sun);border-radius:51% 30% 45% 16%;transform:rotate(-2deg)}
 .intro{margin-top:27px;font-size:clamp(16px,1.44vw,20px);line-height:1.94;letter-spacing:.015em}
 .player{margin-top:33px;gap:9px;position:relative}
 #art{width:min(32%,172px);margin-left:-3%;flex-shrink:0}
@@ -79,7 +79,7 @@ h1 span:after{content:"";position:absolute;left:-.03em;bottom:.02em;width:98%;he
 .playBtn[aria-pressed=true]{background:#fff}
 .playBtn[aria-pressed=true] .tri{border:none;width:14px;height:14px;border-radius:3px;background:var(--ink)}
 #speech{font-size:clamp(13px,1.1vw,15px);letter-spacing:.03em;line-height:1.55;color:var(--dim);margin-top:4px;min-height:1.55em}
-.speaking #speech{font-size:clamp(14px,1.24vw,17px);color:var(--ink);font-weight:900;letter-spacing:0}
+.speaking #speech{font-size:clamp(14px,1.24vw,17px);color:var(--ink);font-weight:800;letter-spacing:0}
 .meter{display:none;border-radius:4px;height:5px;width:86%;background:#dfd6c7;overflow:hidden}
 .meter b{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:#0b8374}
 .speaking .meter{display:block}
@@ -91,11 +91,11 @@ h1 span:after{content:"";position:absolute;left:-.03em;bottom:.02em;width:98%;he
 .flare{position:absolute;top:11%;left:-13%;width:16%;overflow:visible}
 .spark{position:absolute;bottom:8%;right:-10%;width:17%;transform:rotate(8deg)}
 .band{border-block:2.5px solid var(--ink);background:var(--mint);overflow:hidden}
-.band .wrap{display:flex;justify-content:space-evenly;align-items:center;gap:12px;padding:21px 0;font-size:clamp(16px,1.65vw,23px);line-height:1.5;font-weight:900;letter-spacing:.04em}
+.band .wrap{display:flex;justify-content:space-evenly;align-items:center;gap:12px;padding:21px 0;font-size:clamp(16px,1.65vw,23px);line-height:1.5;font-weight:800;letter-spacing:.04em}
 .band svg{width:26px;height:26px;fill:var(--ink)}
 .inner{width:min(970px,86%);margin:auto}
 .story{padding:105px 0;display:grid;align-items:center;grid-template-columns:40% 51%;justify-content:space-between;gap:4%}
-h2{font-size:clamp(32px,3.6vw,51px);line-height:1.4;letter-spacing:-.04em;-webkit-text-stroke:.01em}
+h2{font-size:clamp(32px,3.6vw,51px);line-height:1.4;letter-spacing:.005em}
 .kicker{font-size:14px;letter-spacing:.1em;color:#10675c;display:flex;align-items:center;gap:12px;margin-bottom:13px;font-weight:800}
 .kicker:before{content:"";width:32px;height:3px;background:currentColor}
 .paper{position:relative;transform:rotate(-4deg);padding:8px;background:#fff;border:2.5px solid;border-radius:5px;box-shadow:4px 5px,10px 14px #17213e0d}
@@ -103,7 +103,7 @@ h2{font-size:clamp(32px,3.6vw,51px);line-height:1.4;letter-spacing:-.04em;-webki
 .paper figcaption{font-size:13px;line-height:1.6;padding:12px 2px 4px;text-align:center}
 .beats{list-style:none;padding:0;margin-top:27px;display:grid;gap:17px}
 .beats li{position:relative;padding-left:55px}
-.beats b,.steps b{border:2px solid;border-radius:50%;font-weight:900;display:grid;place-items:center;width:39px;height:39px;position:absolute;top:1px;left:0;line-height:1;background:var(--mint)}
+.beats b,.steps b{border:2px solid;border-radius:50%;font-weight:800;display:grid;place-items:center;width:39px;height:39px;position:absolute;top:1px;left:0;line-height:1;background:var(--mint)}
 .beats li:nth-child(2) b,.steps li:nth-child(2) b{background:var(--sun)}
 .beats li:nth-child(3) b,.steps li:nth-child(3) b{background:#ff957a}
 h3{font-size:22px;line-height:1.5;letter-spacing:-.02em}
@@ -145,7 +145,7 @@ footer .brand span{color:var(--ink);border-color:white;box-shadow:none}
  .brand .icon{width:21px;height:21px}nav a:not(.pill){display:none}.pill{font-size:13px;padding:8px 13px;box-shadow:0 3px}
  .hero{display:flex;flex-direction:column;align-items:center;gap:51px;padding:41px 0 52px}
  .heroText{width:100%;text-align:center}.eyebrow{justify-content:center;font-size:13px;margin-bottom:14px;letter-spacing:.06em}
- h1{font-size:clamp(45px,12.8vw,68px);letter-spacing:-.066em;line-height:1.26}
+ h1{font-size:clamp(40px,12.35vw,67px);letter-spacing:.01em;line-height:1.26}
  .intro{margin-top:17px;line-height:1.9;font-size:clamp(14px,3.85vw,18px);letter-spacing:0}
  .player{margin:21px auto 0;justify-content:center;max-width:408px}
  #art{width:34%;margin-left:-3%}.playwrap{width:67%;gap:6px}
@@ -278,7 +278,7 @@ footer .brand span{color:var(--ink);border-color:white;box-shadow:none}
   <p>Palmimo DevKit 本体と、同じWi-Fiにつないだスマホをご用意ください。</p>
   <ol class="steps">
    <li><b>1</b><h3>Portalで追加</h3><p>「アプリを追加」で下のGitHub URLとブランチ <code>main</code> を指定します。<code>shiromihara.shiro-test</code> があれば「ソースと更新」から更新します。</p></li>
-   <li><b>2</b><h3>スマホで入室</h3><p>Portalでアプリを起動し、ログの6桁を確認します。スマホで本体のアプリ画面を開き、入室コードを入力します。</p></li>
+   <li><b>2</b><h3>スマホで入室</h3><p>Portalでアプリを起動し、ログの6桁を確認します。同じWi-FiのスマホでPortalのアプリURLを開き、入室コードを入力します。</p></li>
    <li><b>3</b><h3>撮るかどうかを選ぶ</h3><p>写る人に確認してから「撮影してあそぶ」を押してください。声と表情だけで遊びたい日は「撮らずにあそぶ」を選べます。</p></li>
   </ol>
   <div class="copybox"><div><span>インストール用 GitHub URL</span><a href="https://github.com/shiromihara/palmimo" id="repo">https://github.com/shiromihara/palmimo</a></div><button type="button" id="copy">URLをコピー</button></div>
@@ -288,7 +288,7 @@ footer .brand span{color:var(--ink);border-color:white;box-shadow:none}
 <section class="faq inner" id="faq" aria-labelledby="faqTitle">
  <div><p class="kicker">遊ぶ前に</p><h2 id="faqTitle">よくある質問</h2></div>
  <div>
-  <details open><summary>写真はどこに残りますか？</summary><p class="answer">本体のメモリに直近6回分まで、各回最長30分です。アプリを停止すると本体の写真は消えます。気に入った写真は停止前にスマホへ保存してください。端末に保存した写真は残ります。</p></details>
+  <details open><summary>写真はどこに残りますか？</summary><p class="answer">本体のメモリに直近6回分まで、各回最長30分残ります。アプリを停止すると本体の写真は消えます。気に入った写真は停止前にスマホへ保存してください。端末に保存した写真は残ります。</p></details>
   <details><summary>このページでも撮影されますか？</summary><p class="answer">ここで遊べるのは、声と表情の見本です。カメラとマイクは使いません。実機でも撮影を選んだ回だけ本体のカメラを使います。録音とモーター操作は行いません。</p></details>
   <details><summary>ほかの人にも写真が見えますか？</summary><p class="answer">同じ本体に入室した人はアルバムを共有します。写真をこのページや外部のAIに送る機能はありません。本体との通信は暗号化されないため、自宅など信頼できるWi-Fiで遊び、入室コードやログは公開しないでください。</p></details>
   <details><summary>笑顔で勝ち負けが決まりますか？</summary><p class="answer">最後はいつもパルミモが降参します。笑顔の判定は写真選びにだけ使い、見逃すこともあります。顔を見つけられないときは、画面の明るさやブレを目安に選びます。</p></details>
