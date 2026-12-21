@@ -1,37 +1,11 @@
-# Palmimo Portal がこのアプリを一覧に出し、設定フォームを作り、起動するための定義。
-# 仕様: https://github.com/Jizai-inc/palmimo-devkit/blob/main/doc/reference/app-manifest.md
-
 schema = 1
-
-# アプリ名。英小文字・数字・ハイフン（先頭は英字、40 文字まで）。
-# 端末上の ID は「<入れた場所>.<name>」になる（GitHub なら owner 名、zip なら zip）。
-# ID は端末に入れたときに決まり、後でここを変えて更新しても変わらない。
-# apps.palmimo.dev に登録したアプリのアプリ名も、登録時の name のまま変わらない。
 name = "shiro-test"
-description = "Portal で指定したメッセージを指定した回数だけログに出し、最後に done と表示します。"
+description = "寝起きのごあいさつ。眠そうな顔からパッと驚き、笑顔で右前脚を振って、おじぎを一度します。起動すると脚と首が動きます。"
+command = ["python", "main.py", "--mode", "{mode}"]
+devices = ["motor_display"]
 
-# 起動コマンド。シェルは通さないので配列で書く。{param} は下の params の値に置き換わる。
-# Portal はこれをアプリのディレクトリで `uv run` 経由で実行する。
-command = ["python", "main.py", "--message", "{message}", "--repeat", "{repeat}"]
-
-# 使うデバイス。camera / audio / motor_display から選ぶ。書かなければどのデバイスも開けない。
-# devices = ["motor_display"]
-
-[params.message]
-type = "string"
-default = "こんにちは、Palmimo!"
-max_length = 100
-description = "ログに出すメッセージ"
-
-[params.repeat]
-type = "int"
-default = 3
-min = 1
-max = 10
-description = "くり返す回数"
-
-# API キーなど、秘密にしたい値は env で宣言する。値は Portal の「環境変数」画面で入れる。
-# [env.EXAMPLE_API_KEY]
-# required = false
-# description = "外部サービスの API キー"
-# help_url = "https://example.com/api-keys"
+[params.mode]
+type = "enum"
+choices = ["greet", "face", "preview"]
+default = "greet"
+description = "greet は表情と前脚・おじぎ、face は顔の表示だけ、preview はログと動作計算だけ。いずれも1回で終了します。"

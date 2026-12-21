@@ -3,15 +3,27 @@ revision = 5
 requires-python = ">=3.13"
 
 [[package]]
+name = "dynamixel-sdk"
+version = "4.0.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pyserial" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/de/ad/05bb6c7fe54c01d2712398872b300891a5b6a0181e69335f4e1717d72805/dynamixel_sdk-4.0.5.tar.gz", hash = "sha256:498ba2090f5f9844ac0610553cc70b8c79e3f6f52f7911425cdb2857210b9630", size = 29695, upload-time = "2026-05-06T02:12:08.389Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/52/a5/319d15afd31997e54e5c88b2fe1d53d15c9e63c3b8d51eda40ddff629443/dynamixel_sdk-4.0.5-py3-none-any.whl", hash = "sha256:36f9c0c078cbb8e87f5413bfcf76da8f50ce07d17690c52e52ad0f0180a7d6d8", size = 103493, upload-time = "2026-05-06T02:12:06.77Z" },
+]
+
+[[package]]
 name = "palmimo"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "palmimo-sdk" },
+    { name = "palmimo-sdk", extra = ["face", "hardware"] },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "palmimo-sdk", specifier = ">=0.1.6" }]
+requires-dist = [{ name = "palmimo-sdk", extras = ["face", "hardware"], specifier = "==0.1.6" }]
 
 [[package]]
 name = "palmimo-sdk"
@@ -23,6 +35,14 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/27/46/c9409afefa2e2b12cb1fbfe01ae934c92f49958c2b868b8bc8c61a6c546a/palmimo_sdk-0.1.6.tar.gz", hash = "sha256:9449973eff299b5c24ade0d2caad258a43de86e3a91d2c384dccfd3da3126254", size = 462724, upload-time = "2026-12-14T05:20:07.708Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/a0/7f/ddb5d5c3c8b8f0a7eb7914d5a1f68782fcf029c1c566c44da4611052b782/palmimo_sdk-0.1.6-py3-none-any.whl", hash = "sha256:dfe28cce4452edfc78b079400acaee52e640c97e54140ec3000dbd40651b381b", size = 295790, upload-time = "2026-12-14T05:20:06.19Z" },
+]
+
+[package.optional-dependencies]
+face = [
+    { name = "pyserial" },
+]
+hardware = [
+    { name = "dynamixel-sdk" },
 ]
 
 [[package]]
