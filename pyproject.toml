@@ -1,15 +1,14 @@
 [project]
 name = "palmimo"
-version = "0.1.0"
-description = "Palmimo の寝起きのごあいさつ"
+version = "0.2.0"
+description = "パルミモ写真館・にらめっこ"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "palmimo-sdk[face,hardware]==0.1.6",
+    "numpy==2.5.5",
+    "opencv-python==4.11.0.86",
+    "palmimo-sdk[face,vision]==0.1.6",
 ]
-
-[project.scripts]
-palmimo = "palmimo:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]

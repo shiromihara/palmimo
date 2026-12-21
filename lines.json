@@ -1,0 +1,67 @@
+{
+  "ready": {
+    "caption": "ぼくと にらめっこしよう！",
+    "offset": 0,
+    "samples": 52290
+  },
+  "brave": {
+    "caption": "ぜったい、わらわないぞ！",
+    "offset": 52290,
+    "samples": 47610
+  },
+  "go": {
+    "caption": "せーの、あっぷっぷ！",
+    "offset": 99900,
+    "samples": 40584
+  },
+  "wait": {
+    "caption": "むむむ… まだまだ！",
+    "offset": 140484,
+    "samples": 36422
+  },
+  "sleep": {
+    "caption": "すぅ… ぐぅ…",
+    "offset": 176906,
+    "samples": 44312
+  },
+  "wake": {
+    "caption": "あっ！ ごめん、ねてた！",
+    "offset": 221218,
+    "samples": 44167
+  },
+  "nose": {
+    "caption": "なんだか、おはなが…",
+    "offset": 265385,
+    "samples": 57494
+  },
+  "sneeze": {
+    "caption": "へっ、へっ… へっくしょん！",
+    "offset": 322879,
+    "samples": 49750
+  },
+  "cheese": {
+    "caption": "はい、チーズ…",
+    "offset": 372629,
+    "samples": 37016
+  },
+  "cake": {
+    "caption": "ケーキ！ たべたーい！",
+    "offset": 409645,
+    "samples": 37072
+  },
+  "laugh": {
+    "caption": "ぷぷっ！ まいりました！",
+    "offset": 446717,
+    "samples": 55945
+  },
+  "victory": {
+    "caption": "きみの かち！",
+    "offset": 502662,
+    "samples": 33010
+  },
+  "snap": {
+    "caption": "とれたよ！",
+    "offset": 535672,
+    "samples": 24627
+  }
+}

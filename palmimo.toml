@@ -1,11 +1,13 @@
 schema = 1
 name = "shiro-test"
-description = "寝起きのごあいさつ。眠そうな顔からパッと驚き、笑顔で右前脚を振って、おじぎを一度します。起動すると脚と首が動きます。"
-command = ["python", "main.py", "--mode", "{mode}"]
-devices = ["motor_display"]
+description = "パルミモ写真館｜親子でにらめっこ。約21秒の遊びから3枚を選びます。ログの6桁でスマホから入室。撮影はボタンを押してから。モーター・マイク不使用。遊び方と音声見本 https://shiromihara.github.io/palmimo/"
+command = ["python", "main.py", "--port", "{port}"]
+url = "http://{host}:{port}/"
+devices = ["camera", "motor_display", "audio"]
 
-[params.mode]
-type = "enum"
-choices = ["greet", "face", "preview"]
-default = "greet"
-description = "greet は表情と前脚・おじぎ、face は顔の表示だけ、preview はログと動作計算だけ。いずれも1回で終了します。"
+[params.port]
+type = "int"
+default = 8765
+min = 1024
+max = 65535
+description = "同じWi-Fiのスマホから開く写真館のポート番号。通常は変更不要です。"
